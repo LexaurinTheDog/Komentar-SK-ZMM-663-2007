@@ -74,7 +74,7 @@ Ustanovenie upravuje tri formy zvýšenia. Primárne sa vyššia suma dohoduje s
 
 Vyššia suma minimálnej mzdy sa následne premieta do nároku na doplatok podľa § 3; zamestnanec, ktorého mzda nedosiahne takto zvýšenú sumu, má právo na rozdiel. Zvýšenie podľa § 5 sa môže týkať mesačnej aj hodinovej sumy; zákon výslovne odkazuje na obe.
 
-Číselné medzery v zákone (chýbajúce § 4 a § 6) vyplývajú z toho, že tieto ustanovenia v platnom znení nie sú obsiahnuté; zákon ich nepremenúval, aby sa zachovala nadväznosť odkazov na § 5, § 7 a § 8.
+Číselné medzery v zákone (chýbajúce § 4 a § 6) vyplývajú z toho, že tieto ustanovenia v platnom znení nie sú obsiahnuté; číslovanie ostatných paragrafov zostalo nezmenené, takže odkazy na § 5, § 7 a § 8 zostávajú zachované.
 
 Príklad: Výrobná spoločnosť bez odborovej organizácie vydá vnútorné rozhodnutie, ktorým ustanoví minimálnu mzdu o 10 % vyššiu, ako je celoštátna suma. Zamestnanec, ktorého mzda za mesiac odpracovaný v plnom rozsahu je nižšia ako táto zvýšená suma, má nárok na doplatok do zvýšenej sumy.
 

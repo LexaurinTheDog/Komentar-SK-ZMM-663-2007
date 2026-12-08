@@ -62,7 +62,7 @@ Ustanovenie je časovo vyčerpané a pre súčasné mzdové vzťahy nemá význa
 
 Prechodné ustanovenie k úprave účinnej od 1. januára 2025 určuje časový nástup zmeneného znenia § 8. Podľa neho sa § 8 v znení účinnom od 1. januára 2025 prvýkrát uplatní na určenie sumy mesačnej minimálnej mzdy na rok 2026.
 
-Význam ustanovenia spočíva v oddelení účinnosti normy od jej aplikácie. Hoci nové znenie § 8 nadobudlo účinnosť 1. januára 2025, suma na rok 2025 sa už určovala v roku 2024 podľa vtedajšej úpravy. Platné znenie § 8 (60 % priemernej nominálnej mesačnej mzdy za rok, ktorý dva roky predchádza cieľovému roku, so zaokrúhlením nahor na celé eurá) sa teda prvýkrát uplatnilo v procese, ktorý v roku 2025 viedol k určeniu sumy na rok 2026.
+Význam ustanovenia spočíva v oddelení účinnosti normy od jej aplikácie. Hoci nové znenie § 8 nadobudlo účinnosť 1. januára 2025, suma na rok 2025 sa už určovala v roku 2024 podľa vtedajšej úpravy. Platné znenie § 8 (60 % priemernej nominálnej mesačnej mzdy za rok, ktorý dva roky predchádza cieľovému roku, so zaokrúhlením nahor na celé eurá) je teda prvýkrát rozhodujúce pre určenie sumy na rok 2026, ak sa na tento rok nedosiahla dohoda podľa § 7.
 
 Pre aplikáciu zákona to znamená, že pri sume na rok 2025 a skoršie roky treba vychádzať z predchádzajúcich znení § 8, prípadne z osobitných prechodných ustanovení (§ 9a a § 9b), a pri sume na rok 2026 a nasledujúce roky z platného znenia § 8. Prechodné ustanovenie sa netýka § 7: dohoda sociálnych partnerov má prednosť pred automatom podľa § 8 v každom roku.
 
